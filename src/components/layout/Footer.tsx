@@ -88,6 +88,17 @@ export function Footer({ lang, dict }: FooterProps) {
 
         <div className="mt-10 border-t border-border pt-6 flex items-center justify-center gap-4 text-xs text-muted-foreground">
           <span>© {new Date().getFullYear()} Carsbybran. {dict.copyright}</span>
+          <span className="opacity-60">
+            {lang === "en" ? "Built by" : "Desarrollado por"}{" "}
+            <a
+              href={`https://www.imsoft.io/${lang === "en" ? "en" : "es"}`}
+              target="_blank"
+              rel="noopener"
+              className="underline-offset-4 transition-opacity hover:opacity-100 hover:underline"
+            >
+              imSoft
+            </a>
+          </span>
           <Link
             href="/login"
             className="opacity-40 hover:opacity-80 transition-opacity"
